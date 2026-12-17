@@ -18,7 +18,7 @@ data/REBUILD_NOTES.md            how the input files were rebuilt on 16 December
 output/                          created by the scripts
 ```
 
-## Input data (put these in data/)
+## Input files included in data/
 
 | File | What it holds |
 |---|---|
@@ -30,7 +30,7 @@ output/                          created by the scripts
 ## How to run
 
 1. Install R 4.3 or newer. RStudio is optional.
-2. Put all the .R files in one folder and the four input files in `data/` inside it.
+2. Clone or download the repository and open its root folder. All R scripts and required input files are already organized in the appropriate locations.
 3. In RStudio, open `PUBH3242-00-run-all.R`, choose Session > Set Working Directory > To Source File Location, then click Source.
    From a terminal in that folder, run `Rscript PUBH3242-00-run-all.R` instead.
 4. Missing packages (dplyr, tidyr, ggplot2, jsonlite, tibble, scales) install on the first run. After that, no internet connection is needed.
