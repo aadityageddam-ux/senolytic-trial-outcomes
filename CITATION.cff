@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this analysis or its coded data, please cite it as below."
+title: "Beyond Biomarkers: what human senolytic trials plan to measure"
+authors:
+  - family-names: Geddam
+    given-names: Aaditya
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/aadityageddam-ux/senolytic-trial-outcomes"
+keywords: [senolytics, aging, geroscience, clinical trials, outcome measures, ClinicalTrials.gov, R]

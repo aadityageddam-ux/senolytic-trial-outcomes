@@ -1,0 +1,5 @@
+"any_bio","any_pr","box","trials"
+FALSE,FALSE,"Neither",3
+FALSE,TRUE,"Patient-relevant only",2
+TRUE,FALSE,"Biomarker only",6
+TRUE,TRUE,"Both kinds",12

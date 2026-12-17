@@ -1,0 +1,24 @@
+"nct_id","short_name","treatment_group","biological_markers","cognition_or_condition_specific_health","patient_relevant","patient_reported_outcomes","physical_function","safety_or_feasibility","any_bio","any_pr","both_kinds","both_with_primary"
+"NCT06431932","Fisetin in healthy older adults","Fisetin","P+S","S","S","S","S","P+S",TRUE,TRUE,TRUE,TRUE
+"NCT06399809","Walking in artery disease","Fisetin","S","-","P+S","-","P+S","-",TRUE,TRUE,TRUE,TRUE
+"NCT06133634","Blood vessel pilot","Fisetin","P+S","-","-","-","-","-",TRUE,FALSE,FALSE,FALSE
+"NCT07676435","Age-related lung decline","Fisetin","P+S","-","S","-","S","-",TRUE,TRUE,TRUE,TRUE
+"NCT07871162","Blood vessel phase 2","Fisetin","P","-","-","-","-","-",TRUE,FALSE,FALSE,FALSE
+"NCT06113016","Breast cancer and exercise","Fisetin","S","S","P+S","S","P+S","S",TRUE,TRUE,TRUE,TRUE
+"NCT05595499","Function after breast cancer","Fisetin","-","S","P+S","S","P+S","S",FALSE,TRUE,FALSE,FALSE
+"NCT04063124","Early Alzheimer's pilot","Dasatinib + quercetin","S","S","S","-","S","-",TRUE,TRUE,TRUE,FALSE
+"NCT07144293","Frailty with HIV","Dasatinib + quercetin","S","S","P+S","S","P+S","P",TRUE,TRUE,TRUE,TRUE
+"NCT05653258","Obesity and fat tissue","Dasatinib + quercetin","P+S","-","-","-","-","-",TRUE,FALSE,FALSE,FALSE
+"NCT04685590","Early Alzheimer's phase 2","Dasatinib + quercetin","S","S","S","-","-","P",TRUE,TRUE,TRUE,FALSE
+"NCT06018467","Osteoporosis","Dasatinib + quercetin","P+S","-","-","-","-","-",TRUE,FALSE,FALSE,FALSE
+"NCT02848131","Chronic kidney disease","Dasatinib + quercetin","P+S","-","S","-","S","-",TRUE,TRUE,TRUE,TRUE
+"NCT07270120","Progressive multiple sclerosis","Dasatinib + quercetin","-","-","-","-","-","P",FALSE,FALSE,FALSE,FALSE
+"NCT05838560","Aging in mental health","Dasatinib + quercetin","-","-","-","-","-","P",FALSE,FALSE,FALSE,FALSE
+"NCT05422885","Mobility and Alzheimer's risk","Dasatinib + quercetin","P+S","P","P+S","-","P+S","-",TRUE,TRUE,TRUE,TRUE
+"NCT02652052","Stem cell transplant survivors","Dasatinib + quercetin","-","-","P","-","P","-",FALSE,TRUE,FALSE,FALSE
+"NCT07000734","Healthy aging program","Dasatinib + quercetin","-","-","-","-","-","P",FALSE,FALSE,FALSE,FALSE
+"NCT07637487","Tocotrienol, middle age","Other agents or multiple regimens","P+S","S","S","-","-","-",TRUE,TRUE,TRUE,TRUE
+"NCT07275359","Metformin in COPD","Other agents or multiple regimens","P","-","-","-","-","P",TRUE,FALSE,FALSE,FALSE
+"NCT04313634","Bone health, older women","Other agents or multiple regimens","P+S","-","-","-","-","-",TRUE,FALSE,FALSE,FALSE
+"NCT04733534","Childhood cancer survivors","Other agents or multiple regimens","P","-","P","-","P","S",TRUE,TRUE,TRUE,TRUE
+"NCT07965230","Dihydroquercetin, heart failure","Other agents or multiple regimens","P+S","-","S","S","S","-",TRUE,TRUE,TRUE,TRUE

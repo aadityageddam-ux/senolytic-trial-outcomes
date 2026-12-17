@@ -1,0 +1,2281 @@
+{
+ "note": "Rebuilt 2026-12-16 from ClinicalTrials.gov API v2 to stand in for the 2026-11-30 snapshot. See REBUILD_NOTES.md.",
+ "studies": {
+  "NCT06431932": {
+   "identificationModule": {
+    "nctId": "NCT06431932",
+    "orgStudyIdInfo": {
+     "id": "Fisetin HIGH"
+    },
+    "secondaryIdInfos": [
+     {
+      "id": "2023-506284-34-00",
+      "type": "CTIS"
+     }
+    ],
+    "organization": {
+     "fullName": "Hvidovre University Hospital",
+     "class": "OTHER"
+    },
+    "briefTitle": "Pilot Trial of Fisetin in Healthy Volunteers and Older Patients With Multimorbidity",
+    "officialTitle": "Pharmacokinetics, Safety, and Efficacy of Fisetin - A Phase I and Pilot Phase IIa Study",
+    "acronym": "Fisetin HIGH"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-05",
+    "overallStatus": "RECRUITING",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2026-03-24",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2028-12-31",
+     "type": "ESTIMATED"
+    },
+    "completionDateStruct": {
+     "date": "2028-12-31",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2024-05-15",
+    "studyFirstSubmitQcDate": "2024-05-21",
+    "studyFirstPostDateStruct": {
+     "date": "2024-05-29",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-05-16",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-05-19",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Population-based pharmacokinetic model for fisetin and metabolites",
+      "description": "To develop a population-based pharmacokinetic (popPK) model for fisetin and its main metabolites in healthy volunteers and older patients, covariates such as body weight, body composition, age, and CYP inducers/inhibitors will be tested for influence on interindividual variability.",
+      "timeFrame": "24 hours"
+     },
+     {
+      "measure": "Adverse events",
+      "description": "Number of participants to experience adverse events",
+      "timeFrame": "Day 1 to 3"
+     },
+     {
+      "measure": "suPAR",
+      "description": "The change in plasma levels of suPAR and a sample size calculation based on these data.",
+      "timeFrame": "Day 1 to 29"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Population-based PKPD model for fisetin",
+      "description": "Changes in any of the measured biomarkers and the relationship between the pharmacokinetics and pharmacodynamics of fisetin will be investigated using population PKPD modeling.",
+      "timeFrame": "24 hours"
+     },
+     {
+      "measure": "Renal excretion of fisetin and its main metabolites",
+      "description": "Urinary levels of fisetin and its main metabolites",
+      "timeFrame": "24 hours"
+     },
+     {
+      "measure": "Symptoms and adverse events",
+      "description": "Number of participants to experience symptoms and clinically significant changes in vital signs (i.e., blood pressure, pulse).",
+      "timeFrame": "Day 1 to 3"
+     },
+     {
+      "measure": "SASP factors and inflammation markers",
+      "description": "The change in plasma levels of SASP factors and inflammation markers (e.g., cytokines, chemokines, proteases, growth factors).",
+      "timeFrame": "Healthy volunteers: day 1, 2, 29. Older patients: day 1, 2, 8, 15, 29, 57, 84."
+     },
+     {
+      "measure": "Senescence",
+      "description": "The change in expression levels of senescence markers (e.g., p16INK4a, p21CIP1/WAF1, SA-B-gal) in immune cells and tissue biopsies (skin and adipose tissue).",
+      "timeFrame": "Healthy volunteers: day 1, 29. Older patients: day 1, 8, 15, 29, 84."
+     },
+     {
+      "measure": "Senolysis",
+      "description": "The change in expression levels of senolysis markers (e.g., leukotriene B4, dihomo-15d-PGJ2 (oxylipin or 1a,1b-dihomo-15-deoxy-D12,14-prostaglandin J2), and 15-Deoxy-delta 12, 14-prostaglandin J2).",
+      "timeFrame": "Healthy volunteers: day 1, 2, 29. Older patients: day 1, 2, 8, 15, 29, 84."
+     },
+     {
+      "measure": "Aging markers",
+      "description": "The change in plasma levels of aging markers (e.g., α-klotho, fibroblast growth factor 21).",
+      "timeFrame": "Healthy volunteers: day 1, 2, 29. Older patients: day 1, 2, 8, 15, 29, 57, 84."
+     },
+     {
+      "measure": "Clinical markers",
+      "description": "The change in levels of routine biochemistry markers (e.g., alanine aminotransferase, albumin, alkaline phosphatase, bilirubin, blood urea nitrogen, coagulation factors II, VII and X and International Normalized Ratio, CRP, creatinine, hemoglobin, lactate dehydrogenase, mean corpuscular hemoglobin concentration, mean corpuscular volume, neutrophils, potassium, sodium, thrombocytes, white blood cell count, cholesterol (total, low-density lipoproteins, high-density lipoproteins), triglycerides, and hemoglobin A1c).",
+      "timeFrame": "Healthy volunteers: day 1, 2, 29. Older patients: day 1, 2, 8, 15, 29, 57, 84."
+     },
+     {
+      "measure": "Frailty Index OutRef",
+      "description": "The change in frailty status calculated as Frailty Index OutREF (FI-OutRef).",
+      "timeFrame": "Healthy volunteers: day 1, 29. Older patients: day 1, 2, 8, 15, 29, 57, 84."
+     },
+     {
+      "measure": "Frailty Index",
+      "description": "The change in frailty status calculated using a modified version of Fried frailty criteria.",
+      "timeFrame": "Healthy volunteers: day 1, 29. Older patients: day 1, 2, 8, 15, 29, 57, 84."
+     },
+     {
+      "measure": "Physical function",
+      "description": "The change in physical function (e.g., gait speed, hand grip strength, chair stand test, balance).",
+      "timeFrame": "Healthy volunteers: day 1, 29. Older patients: day 1, 29, 84."
+     },
+     {
+      "measure": "Cognitive function (Montreal Cogntive Assessment)",
+      "description": "The change in cognitive function assessed using the MoCA score (0-30 with higher scores representing better cognitive function).",
+      "timeFrame": "Healthy volunteers: day 1, 29. Older patients: day 1, 29, 84."
+     },
+     {
+      "measure": "Cognitive function (Digit Symbol Substitution Test)",
+      "description": "The change in cognitive function assessed using the Digit Symbol Substitution Test (number of correct symbols).",
+      "timeFrame": "Healthy volunteers: day 1, 29. Older patients: day 1, 29, 84."
+     },
+     {
+      "measure": "Quality of life",
+      "description": "The change in quality of life assessed using the EuroQol-5D-5L (index value and VAS scale 0-100; with higher scores representing better quality of life).",
+      "timeFrame": "Healthy volunteers: day 1, 29. Older patients: day 1, 29, 84."
+     },
+     {
+      "measure": "Self-rated health",
+      "description": "The change in self-rated health (score 1-5; 1:\"excellent\", 2:\"very good\", 3:\"good\", 4:\"fair\", or 5:\"bad\").",
+      "timeFrame": "Healthy volunteers: day 1, 29. Older patients: day 1, 29, 84."
+     }
+    ]
+   }
+  },
+  "NCT06399809": {
+   "identificationModule": {
+    "nctId": "NCT06399809",
+    "orgStudyIdInfo": {
+     "id": "STU00217306"
+    },
+    "organization": {
+     "fullName": "Northwestern University",
+     "class": "OTHER"
+    },
+    "briefTitle": "Fisetin to Reduce Senescence and Mobility Impairment in PAD",
+    "officialTitle": "Fisetin to Reduce Senescence and Mobility Impairment in Peripheral Artery Disease: the FIRST Pilot Randomized Trial",
+    "acronym": "FIRST"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-11",
+    "overallStatus": "RECRUITING",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2024-09-30",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2027-06-30",
+     "type": "ESTIMATED"
+    },
+    "completionDateStruct": {
+     "date": "2027-08-31",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2023-10-28",
+    "studyFirstSubmitQcDate": "2024-04-30",
+    "studyFirstPostDateStruct": {
+     "date": "2024-05-06",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-11-10",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-11-16",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Six-minute Walk Distance",
+      "description": "Among older people with PAD, the investigators will determine whether, compared to placebo, fisetin improves six-minute walk distance at 4-month follow-up",
+      "timeFrame": "Measured at baseline and 4 month follow-up"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Hand Grip Strength",
+      "description": "Among older people with PAD, the investigators will determine whether, compared to placebo, fisetin improves hand grip strength at 4-month follow-up.\n\nreadouts.",
+      "timeFrame": "Measured at baseline and 4 months"
+     },
+     {
+      "measure": "Short physical performance battery (SPPB)",
+      "description": "Among older people with PAD, the investigators will determine whether, compared to placebo, fisetin improves the short physical performance battery (SPPB) at 4-month follow-up. SPPB range, range 0-12, 12-best",
+      "timeFrame": "Measured at baseline and 4 months"
+     },
+     {
+      "measure": "Number of cells with senescence markers",
+      "description": "Among older people with PAD, the investigators will determine whether, compared to placebo, fisetin decreases cells with senescence markers in lower extremity adipose tissue, blood (CD3+ T lymphocytes), and gastrocnemius muscle at 4-month follow-up.",
+      "timeFrame": "Measured at baseline and 4 months"
+     },
+     {
+      "measure": "Gastrocnemius perfusion",
+      "description": "Among older people with PAD, the investigators will determine whether, compared to placebo, fisetin improves gastrocnemius perfusion at 4-month follow-up. The investigators will use arterial spin labeling with magnetic resonance imaging (MRI) and post-cuff occlusion hyperemia to measure changes in calf perfusion at 3 Tesla. MRI perfusion will be measured using cuff occlusion hyperemia while the participant is supine. Gastrocnemius perfusion will be measured in ml/minute per 100g of tissue.",
+      "timeFrame": "Measured at baseline and 4 months"
+     }
+    ],
+    "otherOutcomes": [
+     {
+      "measure": "Abundance of oxylipin dihomo-15d-PGJ2",
+      "description": "Among older people with PAD, the investigators will determine whether, compared to placebo, fisetin changes abundance of oxylipin dihomo-15d-PGJ2 in blood at 4-month follow-up.",
+      "timeFrame": "Measured at baseline and 4 months"
+     },
+     {
+      "measure": "Abundance of interleukin-6 markers",
+      "description": "Among older people with PAD, the investigators will determine whether, compared to placebo, fisetin changes abundance of interleukin-6 (IL-6) markers in blood at 4-month follow-up. Quantitative reverse transcription-PCR (qRT-PCR) will be performed by Dr. Peterson's lab for RNA encoding IL-6 markers in adipose tissue, including interleukin-8 (IL-8), monocyte chemoattractant protein-1 (MCP-1), IL-1α, growth differentiation factor 15, and IL-6. Abundance of IL-6 markers will be measured in units of pg/mL.",
+      "timeFrame": "Measured at baseline and 4 months"
+     },
+     {
+      "measure": "Gastrocnemius muscle fibrosis",
+      "description": "Among older people with PAD, the investigators will determine whether reduced senescent cell abundance and whether reduced IL-6 factor abundance in blood, gastrocnemius muscle, and adipose tissue, respectively, are correlated with reduced gastrocnemius muscle fibrosis at 4-month follow up. Antibodies to collagen I and III will quantify extracellular matrix composition. Picrosirius Red histochemistry will quantify total fibrous collagen, with polarized light to assess collagen organization.",
+      "timeFrame": "Measured at baseline and 4 months"
+     },
+     {
+      "measure": "Gastrocnemius muscle collagen",
+      "description": "Among older people with PAD, the investigators will determine whether reduced senescent cell abundance and whether reduced IL-6 factor abundance in blood, gastrocnemius muscle, and adipose tissue, respectively, are correlated with reduced gastrocnemius muscle collagen at 4-month follow up. Antibodies to collagen I and III will quantify extracellular matrix composition. Picrosirius Red histochemistry will quantify total fibrous collagen, with polarized light to assess collagen organization.",
+      "timeFrame": "Measured at baseline and 4 months"
+     },
+     {
+      "measure": "Abundance of cells with increased myofiber size",
+      "description": "Among older people with PAD, the investigators will determine whether reduced senescent cell abundance and whether reduced IL-6 factor abundance in blood, gastrocnemius muscle, and adipose tissue, respectively, are correlated with a reduced abundance of cells with increased myofiber size at 4-month follow up. Muscle fiber cross-sectional area will be quantified and 4',6-diamidino-2-phenylindole (DAPI) staining performed for centrally nucleated fibers, a marker of ischemic injury/regeneration.",
+      "timeFrame": "Measured at baseline and 4 months"
+     },
+     {
+      "measure": "Abundance of cells with central nuclei",
+      "description": "Among older people with PAD, the investigators will determine whether reduced senescent cell abundance and whether reduced IL-6 factor abundance in blood, gastrocnemius muscle, and adipose tissue, respectively, are correlated with a reduced abundance of cells with central nuclei at 4-month follow up. Muscle fiber cross-sectional area will be quantified and DAPI staining performed for centrally nucleated fibers, a marker of ischemic injury/regeneration.",
+      "timeFrame": "Measured at baseline and 4 months"
+     },
+     {
+      "measure": "Interleukin-6 mRNA abundance",
+      "description": "Among older people with PAD, the investigators will determine whether, compared to placebo, fisetin changes IL-6 mRNA abundance in gastrocnemius muscle and lower extremity adipose tissue at 4-month follow-up. qRT-PCR will quantify IL-6 mRNAs as described for fat tissue",
+      "timeFrame": "Measured at baseline and 4 months"
+     }
+    ]
+   }
+  },
+  "NCT06133634": {
+   "identificationModule": {
+    "nctId": "NCT06133634",
+    "orgStudyIdInfo": {
+     "id": "23-0288"
+    },
+    "organization": {
+     "fullName": "University of Colorado, Boulder",
+     "class": "OTHER"
+    },
+    "briefTitle": "Fisetin to Improve Vascular Function in Older Adults",
+    "officialTitle": "Clinical Translation of Senolytic Therapy With Fisetin to Improve Vascular Function in Older Adults"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-09",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2023-09-25",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2026-03-31",
+     "type": "ACTUAL"
+    },
+    "completionDateStruct": {
+     "date": "2027-03-31",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2023-11-10",
+    "studyFirstSubmitQcDate": "2023-11-10",
+    "studyFirstPostDateStruct": {
+     "date": "2023-11-15",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-09-22",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-09-25",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Change from baseline in endothelial function at 1 month",
+      "description": "Brachial artery flow-mediated dilation",
+      "timeFrame": "1 month"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Change from baseline in aortic stiffness at 1 month",
+      "description": "Carotid-femoral pulse wave velocity",
+      "timeFrame": "1 month"
+     }
+    ],
+    "otherOutcomes": [
+     {
+      "measure": "Change from baseline in suppression of endothelial function by mitochondrial oxidative stress at 1 month",
+      "description": "Change in brachial artery flow-mediated dilation with acute, supratherapeutic MitoQ (160mg)",
+      "timeFrame": "1 month"
+     },
+     {
+      "measure": "Change from baseline in endothelial cell markers of cellular senescence at 1 month",
+      "description": "Endothelial cell abundance of p16 and p21",
+      "timeFrame": "1 month"
+     },
+     {
+      "measure": "Change from baseline in blood cell markers of cellular senescence at 1 month",
+      "description": "p16-positive T-cells",
+      "timeFrame": "1 month"
+     },
+     {
+      "measure": "Change from baseline in plasma markers of the senescence-associated secretory phenotype",
+      "description": "Circulating pro-inflammatory cytokines and chemokines",
+      "timeFrame": "1 month"
+     }
+    ]
+   }
+  },
+  "NCT07676435": {
+   "identificationModule": {
+    "nctId": "NCT07676435",
+    "orgStudyIdInfo": {
+     "id": "STUDY00003866"
+    },
+    "organization": {
+     "fullName": "Cedars-Sinai Medical Center",
+     "class": "OTHER"
+    },
+    "briefTitle": "Ongoing Lung Decline With Age Intensified Response",
+    "officialTitle": "A PHASE II, DOUBLE-BLIND, PLACEBO-CONTROLLED STUDY EVALUATING THE ONGOING LUNG DECLINE WITH AGE INTENSIFIED RESPONSE (OLD AIR)",
+    "acronym": "OLD AIR"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-06",
+    "overallStatus": "RECRUITING",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2026-06-17",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2027-06-16",
+     "type": "ESTIMATED"
+    },
+    "completionDateStruct": {
+     "date": "2027-07-15",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2026-06-24",
+    "studyFirstSubmitQcDate": "2026-06-24",
+    "studyFirstPostDateStruct": {
+     "date": "2026-06-30",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-10-09",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-10-15",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Forced Vital Capacity (FVC)",
+      "description": "Forced vital capacity measured by spirometry to assess lung function following treatment with fisetin versus placebo.",
+      "timeFrame": "Baseline and Day 14"
+     },
+     {
+      "measure": "Forced Expiratory Volume in 1 Second (FEV1)",
+      "description": "Forced expiratory volume in one second measured by spirometry following treatment with fisetin versus placebo.",
+      "timeFrame": "Baseline and Day 14"
+     },
+     {
+      "measure": "FEV1/FVC Ratio",
+      "description": "Ratio of FEV1 to FVC measured by spirometry following treatment with fisetin versus placebo.",
+      "timeFrame": "Baseline and Day 14"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "6-Minute Walk Distance (6MWD)",
+      "description": "Change in distance walked during a standardized 6-minute walk test, with pulse oximetry monitoring before and after the test.",
+      "timeFrame": "Baseline and Day 14"
+     },
+     {
+      "measure": "Peak Oxygen Uptake (VO₂)",
+      "description": "Change in peak oxygen uptake measured during cardiopulmonary exercise testing (CPET) as an assessment of exercise capacity and cardiopulmonary fitness.",
+      "timeFrame": "Baseline and Day 14"
+     },
+     {
+      "measure": "Biomarkers of Cellular Senescence",
+      "description": "Change in circulating biomarkers associated with cellular senescence measured from blood samples collected before and after treatment.",
+      "timeFrame": "Baseline and Day 14"
+     }
+    ]
+   }
+  },
+  "NCT07871162": {
+   "identificationModule": {
+    "nctId": "NCT07871162",
+    "orgStudyIdInfo": {
+     "id": "26-0526"
+    },
+    "secondaryIdInfos": [
+     {
+      "id": "R01AG094826",
+      "type": "NIH",
+      "link": "https://reporter.nih.gov/quickSearch/R01AG094826"
+     }
+    ],
+    "organization": {
+     "fullName": "University of Colorado, Boulder",
+     "class": "OTHER"
+    },
+    "briefTitle": "Fisetin for Improving Vascular Function in Older Adults: A Phase II Clinical Trial",
+    "officialTitle": "Targeting Cellular Senescence With Fisetin for Improving Vascular Endothelial Function in Older Adults"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-10",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2026-11",
+     "type": "ESTIMATED"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2031-03",
+     "type": "ESTIMATED"
+    },
+    "completionDateStruct": {
+     "date": "2031-06",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2026-10-06",
+    "studyFirstSubmitQcDate": "2026-10-06",
+    "studyFirstPostDateStruct": {
+     "date": "2026-10-13",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-10-09",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-10-15",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Change from baseline in endothelial function at 3 months",
+      "description": "Brachial artery flow-mediated dilation",
+      "timeFrame": "3 months"
+     }
+    ],
+    "otherOutcomes": [
+     {
+      "measure": "Change from baseline in suppression of endothelial function by mitochondrial oxidative stress at 3 months",
+      "description": "Change in brachial artery flow-mediated dilation with acute, supratherapeutic MitoQ (160mg)",
+      "timeFrame": "3 months"
+     },
+     {
+      "measure": "Change from baseline in the effects of circulating factors on endothelial cell nitric oxide (NO) and total and mitochondrial reactive oxygen species (mitoROS) production at 3 months",
+      "description": "Effects of changes circulating factors on endothelial cell nitric oxide (NO) and total and mitochondrial reactive oxygen species (mitoROS) production using human aortic endothelial cells in culture",
+      "timeFrame": "3 months"
+     },
+     {
+      "measure": "Change from baseline in cerebrovascular function at 3 months",
+      "description": "Change in middle cerebral artery reactivity and/or internal carotid artery dilation to hypercapnia, and/or middle cerebral artery pulsatility index, and/or total cerebral blood flow at 3 months",
+      "timeFrame": "3 months"
+     },
+     {
+      "measure": "Change from baseline in endothelial cell markers of cellular senescence at 3 months",
+      "description": "Endothelial cell expression of p16, p21 and markers of cell senescence",
+      "timeFrame": "3 months"
+     },
+     {
+      "measure": "Change from baseline in markers of cellular senescence and the senescence-associated secretory phenotype (SASP) in circulation at 3 months",
+      "timeFrame": "3 months"
+     },
+     {
+      "measure": "Change from baseline in large elastic artery stiffness at 3 months",
+      "description": "Change in aortic stiffness via carotid-femoral pulse wave velocity and/or carotid artery stiffness by carotid artery compliance",
+      "timeFrame": "3 months"
+     },
+     {
+      "measure": "Change from baseline in cognitive function at 3 months",
+      "description": "Change in NIH Toolbox measures of cognitive function and/or assessed with the Trail Making Tests from baseline to 3 months",
+      "timeFrame": "3 months"
+     }
+    ]
+   }
+  },
+  "NCT06113016": {
+   "identificationModule": {
+    "nctId": "NCT06113016",
+    "orgStudyIdInfo": {
+     "id": "23-001171"
+    },
+    "secondaryIdInfos": [
+     {
+      "id": "P30CA016042",
+      "type": "NIH",
+      "link": "https://reporter.nih.gov/quickSearch/P30CA016042"
+     },
+     {
+      "id": "R01CA280088",
+      "type": "NIH",
+      "link": "https://reporter.nih.gov/quickSearch/R01CA280088"
+     },
+     {
+      "id": "NCI-2023-06774",
+      "type": "REGISTRY",
+      "domain": "CTRP (Clinical Trial Reporting Program)"
+     }
+    ],
+    "organization": {
+     "fullName": "Jonsson Comprehensive Cancer Center",
+     "class": "OTHER"
+    },
+    "briefTitle": "Prevention of Frailty With Fisetin and Exercise in Breast Cancer Survivors",
+    "officialTitle": "A Phase II Randomized Placebo-Controlled Study of Fisetin and Exercise to Prevent Frailty in Breast Cancer Survivors",
+    "acronym": "PROFFi"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-07",
+    "overallStatus": "RECRUITING",
+    "startDateStruct": {
+     "date": "2024-07-23",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2028-10-31",
+     "type": "ESTIMATED"
+    },
+    "completionDateStruct": {
+     "date": "2031-10-31",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2023-10-26",
+    "studyFirstSubmitQcDate": "2023-10-26",
+    "studyFirstPostDateStruct": {
+     "date": "2023-11-02",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-07-28",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-07-30",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Change in 6 minute walk distance (6MWD)",
+      "description": "The 6MWD will assess the distance walked over 6 minutes and is measured in meters. A linear model will be fit to outcome variable (change score) with a factor variable representing the four study arms and control for baseline 6MWD, site, and age stratum. The analysis will be conducted as intention-to-treat analysis. Will conduct an as-treated analysis, comparing the treatments received (instead of as-randomized).",
+      "timeFrame": "From baseline to day 120"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Change in heart rate",
+      "description": "Changes will be calculated for treatments A, B, AB, and C. Linear models will be used to determine treatment effects using the two-stage testing procedure. Will conduct as-treated analysis and linear mixed models will also be fit to examine trends.",
+      "timeFrame": "From baseline to day 120"
+     },
+     {
+      "measure": "Change in step count",
+      "description": "Changes will be calculated for treatments A, B, AB, and C. Linear models will be used to determine treatment effects using the two-stage testing procedure. Will conduct as-treated analysis and linear mixed models will also be fit to examine trends.",
+      "timeFrame": "From baseline to day 120"
+     },
+     {
+      "measure": "Change in short physical performance battery (SPPB)",
+      "description": "Changes will be calculated for treatments A, B, AB, and C. Linear models will be used to determine treatment effects using the two-stage testing procedure. Will conduct as-treated analysis and linear mixed models will also be fit to examine trends.",
+      "timeFrame": "From baseline to day 120"
+     },
+     {
+      "measure": "Change in grip strength",
+      "description": "Changes will be calculated for treatments A, B, AB, and C. Linear models will be used to determine treatment effects using the two-stage testing procedure. Will conduct as-treated analysis and linear mixed models will also be fit to examine trends.",
+      "timeFrame": "From baseline to day 120"
+     },
+     {
+      "measure": "Change in frailty phenotype",
+      "description": "Changes will be calculated for treatments A, B, AB, and C. Linear models will be used to determine treatment effects using the two-stage testing procedure. Will conduct as-treated analysis and linear mixed models will also be fit to examine trends.",
+      "timeFrame": "From baseline to day 120"
+     },
+     {
+      "measure": "Change in physical function subsection of Short Form (SF)-36",
+      "description": "Changes will be calculated for treatments A, B, AB, and C. Linear models will be used to determine treatment effects using the two-stage testing procedure. Will conduct as-treated analysis and linear mixed models will also be fit to examine trends.",
+      "timeFrame": "From baseline to day 120"
+     },
+     {
+      "measure": "Change in the Borg Rating of Perceived Exertion (RPE)",
+      "description": "Changes will be calculated for treatments A, B, AB, and C. Linear models will be used to determine treatment effects using the two-stage testing procedure. Will conduct as-treated analysis and linear mixed models will also be fit to examine trends.",
+      "timeFrame": "From baseline to day 120"
+     },
+     {
+      "measure": "Change in Quality of Life Questionnaire - Chemotherapy-Induced Peripheral Neuropathy 20 (QLQ-CIPN20) scores",
+      "description": "Changes will be calculated for treatments A, B, AB, and C. Linear models will be used to determine treatment effects using the two-stage testing procedure. Will conduct as-treated analysis and linear mixed models will also be fit to examine trends. Quality of Life Questionnaire - Chemotherapy-Induced Peripheral Neuropathy 20 (QLQ-CIPN20). Scoring range is from 20-80. A lower score defines a more favorable outcome.",
+      "timeFrame": "From baseline to day 120"
+     },
+     {
+      "measure": "Change in Patient Reported Outcomes Measurement Information System (PROMIS) cognitive function short form score",
+      "description": "Changes will be calculated for treatments A, B, AB, and C. Linear models will be used to determine treatment effects using the two-stage testing procedure. Will conduct as-treated analysis and linear mixed models will also be fit to examine trends. Patient Reported Outcomes Measurement Information System (PROMIS) cognitive function short form. A composite score of 0-40 is created with higher scores indicating a better health outcome.",
+      "timeFrame": "From baseline to day 120"
+     },
+     {
+      "measure": "Change in SF-36 scores",
+      "description": "Changes will be calculated for treatments A, B, AB, and C. Linear models will be used to determine treatment effects using the two-stage testing procedure. Will conduct as-treated analysis and linear mixed models will also be fit to examine trends. Soring range is 0-100. a higher score defines a more favorable outcome.",
+      "timeFrame": "From baseline to day 120"
+     },
+     {
+      "measure": "Local and distant recurrence free survival",
+      "timeFrame": "Up to 3 years"
+     },
+     {
+      "measure": "Breast cancer specific survival",
+      "timeFrame": "Up to 3 years"
+     },
+     {
+      "measure": "Overall survival",
+      "timeFrame": "Up to 3 years"
+     },
+     {
+      "measure": "Incidence of adverse events",
+      "description": "Measured by National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events (CTCAE) version (v)5.0.",
+      "timeFrame": "Up to day 120"
+     },
+     {
+      "measure": "Adherence rate",
+      "description": "Treatment adherence will be evaluated in clinic on day 1 of each cycle and via telephone follow-up on day 2, day 3 of each cycle. Adherence information obtained will include the start and finish time for ingesting the drug and the number of pills ingested. Adherence will also be collected in a pill diary.",
+      "timeFrame": "Up to day 120"
+     }
+    ]
+   }
+  },
+  "NCT05595499": {
+   "identificationModule": {
+    "nctId": "NCT05595499",
+    "orgStudyIdInfo": {
+     "id": "23-001170"
+    },
+    "secondaryIdInfos": [
+     {
+      "id": "NCI-2022-08061",
+      "type": "REGISTRY",
+      "domain": "CTRP (Clinical Trial Reporting Program)"
+     },
+     {
+      "id": "P30CA016042",
+      "type": "NIH",
+      "link": "https://reporter.nih.gov/quickSearch/P30CA016042"
+     },
+     {
+      "id": "R21CA277660",
+      "type": "NIH",
+      "link": "https://reporter.nih.gov/quickSearch/R21CA277660"
+     },
+     {
+      "id": "K76AG074918",
+      "type": "NIH",
+      "link": "https://reporter.nih.gov/quickSearch/K76AG074918"
+     }
+    ],
+    "organization": {
+     "fullName": "Jonsson Comprehensive Cancer Center",
+     "class": "OTHER"
+    },
+    "briefTitle": "Fisetin to Improve Physical Function in Stage I-III Breast Cancer Survivors",
+    "officialTitle": "A Phase II Randomized Double-Blind Placebo-Controlled Study of Fisetin to Improve Physical Function in Breast Cancer Survivors"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-07",
+    "overallStatus": "RECRUITING",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2023-03-27",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2027-08-14",
+     "type": "ESTIMATED"
+    },
+    "completionDateStruct": {
+     "date": "2028-08-14",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2022-10-19",
+    "studyFirstSubmitQcDate": "2022-10-19",
+    "studyFirstPostDateStruct": {
+     "date": "2022-10-27",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-07-16",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-07-17",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Change in 6-minute walk distance (6MWD)",
+      "description": "The 6MWD is a validated measure of physical function. Participants walk at their own pace for 6 minutes and distance (in meters) is measured at the end. Will be treated as a continuous variable. Its distribution will be transformed to normality as appropriate, Initially, a simple t-test will be used to compare the means of 6MWD at Day 60 by treatment groups.",
+      "timeFrame": "Baseline to day 60"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Change in grip strength",
+      "description": "Generalized estimating equation (GEE) models will be fitted. The variables also will be dichotomized (e.g., \\< median, \\>= median) and GEE models for binary data used to access change in grip strength.\n\nGrip strength will be obtained using a hand dynamometer.",
+      "timeFrame": "From baseline to day 60"
+     },
+     {
+      "measure": "Change in Short Physical Performance Battery score",
+      "description": "GEE models will be fitted. The variables also will be dichotomized (e.g., \\< median, \\>= median) and GEE models for binary data used to access change in short physical performance battery score.",
+      "timeFrame": "From baseline to day 60"
+     },
+     {
+      "measure": "Change in frailty phenotype",
+      "description": "GEE models will be fitted. The variables also will be dichotomized (e.g., \\< median, \\>= median) and GEE models for binary data used to test treatment effects over time.",
+      "timeFrame": "From baseline to day 60"
+     },
+     {
+      "measure": "Change in physical function component of 36-item Short Form (SF-36)",
+      "description": "GEE models will be fitted. The variables also will be dichotomized (e.g., \\< median, \\>= median) and GEE models for binary data used to test treatment effects over time.",
+      "timeFrame": "From baseline to day 60"
+     },
+     {
+      "measure": "Change in the Borg Rating of Perceived Exertion score",
+      "description": "GEE models will be fitted. The variables also will be dichotomized (e.g., \\< median, \\>= median) and GEE models for binary data used to test treatment effects over time.",
+      "timeFrame": "From baseline to day 60"
+     },
+     {
+      "measure": "Change in Quality of Life Questionnaire Chemotherapy-Induced Peripheral Neuropathy 20 scores",
+      "description": "GEE models will be fitted. The variables also will be dichotomized (e.g., \\< median, \\>= median) and GEE models for binary data used to test treatment effects over time.",
+      "timeFrame": "From baseline to day 60"
+     },
+     {
+      "measure": "Change in Patient Reported Outcomes Measurement Information System cognitive function short form score",
+      "description": "GEE models will be fitted. The variables also will be dichotomized (e.g., \\< median, \\>= median) and GEE models for binary data used to test treatment effects over time.",
+      "timeFrame": "From baseline to day 60"
+     },
+     {
+      "measure": "Change in composite SF-36 score",
+      "description": "GEE models will be fitted. The variables also will be dichotomized (e.g., \\< median, \\>= median) and GEE models for binary data used to test treatment effects over time.",
+      "timeFrame": "From baseline to day 60"
+     },
+     {
+      "measure": "Change in sleep (Insomnia Severity Index score)",
+      "description": "GEE models will be fitted. The variables also will be dichotomized (e.g., \\< median, \\>= median) and GEE models for binary data used to test treatment effects over time.",
+      "timeFrame": "From baseline to day 60"
+     },
+     {
+      "measure": "Change in anxiety (Generalized Anxiety Disorder-7 score)",
+      "description": "GEE models will be fitted. The variables also will be dichotomized (e.g., \\< median, \\>= median) and GEE models for binary data used to test treatment effects over time.",
+      "timeFrame": "From baseline to day 60"
+     },
+     {
+      "measure": "Change in depression (Patient Health Questionnaire-8 score)",
+      "description": "GEE models will be fitted. The variables also will be dichotomized (e.g., \\< median, \\>= median) and GEE models for binary data used to test treatment effects over time.",
+      "timeFrame": "From baseline to day 60"
+     },
+     {
+      "measure": "Local recurrence free survival",
+      "description": "Will be compared between fisetin and placebo using the stratified log-rank test. The stratified Cox regression model will be used to obtain the estimate of the hazard ratio and the 95% confidence interval. The distributions of various survival endpoints will be estimated using the Kaplan-Meier method.",
+      "timeFrame": "Up to 3 years"
+     },
+     {
+      "measure": "Distant recurrence free survival",
+      "description": "Will be compared between fisetin and placebo using the stratified log-rank test. The stratified Cox regression model will be used to obtain the estimate of the hazard ratio and the 95% confidence interval. The distributions of various survival endpoints will be estimated using the Kaplan-Meier method.",
+      "timeFrame": "Up to 3 years"
+     },
+     {
+      "measure": "Breast cancer specific survival and overall survival",
+      "description": "Will be compared between fisetin and placebo using the stratified log-rank test. The stratified Cox regression model will be used to obtain the estimate of the hazard ratio and the 95% confidence interval. The distributions of various survival endpoints will be estimated using the Kaplan-Meier method.",
+      "timeFrame": "Up to 3 years"
+     },
+     {
+      "measure": "Overall survival",
+      "description": "Will be compared between fisetin and placebo using the stratified log-rank test. The stratified Cox regression model will be used to obtain the estimate of the hazard ratio and the 95% confidence interval. The distributions of various survival endpoints will be estimated using the Kaplan-Meier method.",
+      "timeFrame": "Up to 3 years"
+     },
+     {
+      "measure": "Adverse events rates",
+      "description": "Measured by National Cancer Institute Common Terminology Criteria for Adverse Events (CTCAE) version (v.)5. Adverse events will be determined at each time point per patient as the presence (yes/no) of toxicities (CTCAE v 5.0) of grade \\>= 2. The number of patients with adverse events will be compared by treatment arms using Fisher's exact test. GEE models for binary data will also be used to compare the proportion of patients with adverse events over time by treatment.",
+      "timeFrame": "Up to 90 days"
+     },
+     {
+      "measure": "Adherence rate",
+      "description": "Measured by pill diary. Treatment adherence (yes/no) for each patient at each time point will be determined. A patient will be considered adherent (coded 1) if she took all the required capsules within the allotted time, and non-adherent (coded 0) otherwise. The number of capsules taken in the allotted time out of the total required will also be recorded. Will then compare between treatments the proportion of adherent patients and the average proportion of capsules taken within the allotted time across patients at each time point using the t-test. Time point-specific analysis will be performed since conditions for pill-taking differ between the clinic (supervised) and patients' home (self-administered).",
+      "timeFrame": "From baseline up to 30 days"
+     }
+    ]
+   }
+  },
+  "NCT07637487": {
+   "identificationModule": {
+    "nctId": "NCT07637487",
+    "orgStudyIdInfo": {
+     "id": "UKM PPI/111/8/JEP-2022-676"
+    },
+    "organization": {
+     "fullName": "National University of Malaysia",
+     "class": "OTHER"
+    },
+    "briefTitle": "Tocotrienol Supplementa as A Senolytic Agent in Middle-aged Adults",
+    "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled Phase 2 Clinical Trial Evaluating Tocotrienol-Rich Fraction as a Senolytic Agent in Middle-Aged Adults"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-06",
+    "overallStatus": "RECRUITING",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2023-10-31",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2024-12-19",
+     "type": "ACTUAL"
+    },
+    "completionDateStruct": {
+     "date": "2027-01-30",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2025-12-29",
+    "studyFirstSubmitQcDate": "2026-06-04",
+    "studyFirstPostDateStruct": {
+     "date": "2026-06-09",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-06-04",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-06-09",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Blood pressure",
+      "description": "Blood pressure in mmHg using Sphygmomanometer",
+      "timeFrame": "Baseline, Month 3 and Month 6"
+     },
+     {
+      "measure": "Changes in Advanced Glycation End Products (AGEs)",
+      "description": "Changes in blood AGEs concentration measured by ELISA will be quantified as circulating glycoxidation markers and expressed in arbitrary units (AU) or µg/mL",
+      "timeFrame": "Baseline, Month 3, and Month 6"
+     },
+     {
+      "measure": "Changes in Protein Carbonyl",
+      "description": "Change in blood protein carbonyl concentration measured by ELISA , will be quantified as nmol carbonyl/mg protein",
+      "timeFrame": "Baseline, Month 3, and Month 6"
+     },
+     {
+      "measure": "Change in Malondialdehyde (MDA)",
+      "description": "Change in blood malondialdehyde concentration measured by high-performance liquid chromatography (HPLC)",
+      "timeFrame": "Baseline, Month 3, and Month 6"
+     },
+     {
+      "measure": "Change in DNA Damage",
+      "description": "Change in blood DNA damage levels measured using validated laboratory assays",
+      "timeFrame": "Baseline, Month 3, and Month 6"
+     },
+     {
+      "measure": "Body Composition assessment",
+      "description": "Measured using Inbody 770 Analyzer at Physiology Department; BMI (kg/m²) calculated from weight (kg) and height (m); Body fat percentage (%); visceral fate (cm²); basal metabolic rate (kcal); waist to hip ratio",
+      "timeFrame": "Baseline, Month 3, and Month 6"
+     },
+     {
+      "measure": "Food intake questionnaire",
+      "description": "Food frequency questionnaires (FFQ) will be completed by the participants, and analyse through Diet Information Management System; Result reported for carbohydrate (g), Cholesterol (mg), Energy (kcal), Fat (g), Fibre (g), Protein (g), vitamin E (mg), water (g)",
+      "timeFrame": "Baseline, Month 3, and Month 6"
+     },
+     {
+      "measure": "Changes in SASP Gene expression",
+      "description": "Change in senescence-associated secretory phenotype (SASP) gene expression levels in peripheral blood measured by quantitative real-time polymerase chain reaction (qRT-PCR)",
+      "timeFrame": "Baseline, Month 3, and Month 6"
+     },
+     {
+      "measure": "Change in SASP Protein expression",
+      "description": "Change in senescence-associated secretory phenotype (SASP) protein expression levels in peripheral blood measured using protein array analysis",
+      "timeFrame": "Baseline, Month 3, and Month 6"
+     },
+     {
+      "measure": "Change in Tumor Necrosis Factor-Alpha (TNF-α)",
+      "description": "Change in blood TNF-α concentration measured by enzyme-linked immunosorbent assay (ELISA), qill be quantified in picograms per millilitre (pg/mL).",
+      "timeFrame": "Baseline, Month 3, and Month 6"
+     },
+     {
+      "measure": "Change in Inteleukin-6 (IL-6)",
+      "description": "Change in blood IL-6 concentration measured by enzyme-linked immunosorbent assay (ELISA)",
+      "timeFrame": "Baseline, Month 3, and Month 6"
+     },
+     {
+      "measure": "Change in ATP production",
+      "description": "Change in mitochondrial ATP production in peripheral blood measured using Seahorse analysis",
+      "timeFrame": "Baseline, Month 3, and Month 6"
+     },
+     {
+      "measure": "Change in Mitochondrial Complex V Enzyme Activity",
+      "description": "Change in mitochondrial Complex V enzyme activity measured in peripheral blood samples",
+      "timeFrame": "Baseline, Month 3, and Month 6"
+     },
+     {
+      "measure": "Change in Mitochondrial Membrane Potential",
+      "description": "Changes in mitochondrial membrane potential measured in peripheral blood samples",
+      "timeFrame": "Baseline, Month 3, and Month 6"
+     },
+     {
+      "measure": "Change in Plasma Alpha-Tocotrienol Concentration",
+      "description": "Change in plasma α-tocotrienol concentration measured by HPLC will be quantified in micromoles per litre (µmol/L) or micrograms per millilitre (µg/mL).",
+      "timeFrame": "Baseline, Month 3, and Month 6"
+     },
+     {
+      "measure": "Change in Plasma Gamma- Tocotrienol Concentration",
+      "description": "Change in plasma γ-tocotrienol concentration measured by HPLC will be quantified in micromoles per litre (µmol/L) or micrograms per millilitre (µg/mL).",
+      "timeFrame": "Baseline, Month 3, and Month 6"
+     },
+     {
+      "measure": "Change in Total Plasma Tocotrienol Concentration",
+      "description": "Change in total plasma tocotrienol concentration measured by HPLC will be quantified in micromoles per litre (µmol/L) or micrograms per millilitre (µg/mL).",
+      "timeFrame": "Baseline, Month 3, and Month 6"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Muscle mass",
+      "description": "Appendicular lean mass in kilograms, kg will be measured using Dual-Energy X-ray Absorptiometry, (DEXA)",
+      "timeFrame": "Baseline and Month 6"
+     },
+     {
+      "measure": "Fat mass",
+      "description": "Fat mass in gram, g will be measured using Dual-Energy X-ray Absorptiometry, (DEXA)",
+      "timeFrame": "Baseline and Month 6"
+     },
+     {
+      "measure": "Bone mineral content (BMC)",
+      "description": "Bone mineral content in gram, g will be measured using Dual-Energy X-ray Absorptiometry, (DEXA)",
+      "timeFrame": "Baseline and Month 6"
+     },
+     {
+      "measure": "Cognitive Function",
+      "description": "The assessment instrument, the Montreal Cognitive Assessment (MoCA) test will be administered. The evaluation involves assessing participants through questions and instructions covering executive and spatial cognitive domains. The maximum score is 30. A score of 26 and above indicates no cognitive impairment.",
+      "timeFrame": "Baseline and Month 6"
+     },
+     {
+      "measure": "Recall memory function",
+      "description": "The Rey Auditory Verbal Learning Test (RAVLT) will be utilized. the RAVLT includes two distinct word lists (A and B). Participants will recall the items from list A over five trials (Memory A1 to A5). Following this, an interference list (list B), comprising 15 unrelated nouns, will be introduced, and participants will attempt to recall as many words as possible from it. Subsequently, participants will be asked to recall the words from list A (Delayed recall/memory A6) without the examiner repeating the list. The number of correctly recalled words for each trial will be totaled to generate a score.\n\nTotal Learning Score (Sum of Trials A1-A5) to indicate normal performance: 45-65, Mild Cognitive impairment: 30-45, dementia: below 30. For delayed recall score (M6), to indicate normal performance: ≥8-12 words recalled, Mild Cognitive Impairment: 4-7 words recalled, and dementia: ≤3 words recalled",
+      "timeFrame": "Baseline and Month 6"
+     },
+     {
+      "measure": "Working memory function",
+      "description": "The Digit Span Test involves recalling numbers in the same order (forward), reverse order (backward), or ascending order (sequencing). The test starts with short sequences and increases in length to assess memory capacity. A higher score (20 - 30) indicates better cognitive function, while a lower score (0 - 19) may suggest attention or memory issues. The total score is 30.",
+      "timeFrame": "Baseline and Month 6"
+     },
+     {
+      "measure": "Change in Pulse Wave Velocity (PWV)",
+      "description": "Change in arterial stiffness assessed by pulse wave velocity using an Arteriograph device, will be recorded in metres per second (m/s)",
+      "timeFrame": "Baseline and Month 6"
+     },
+     {
+      "measure": "Change in Augmentation Index (Aix)",
+      "description": "Change in arterial wave reflection assessed by augmentation index using an Arteriograph device will be expressed as a percentage (%).",
+      "timeFrame": "Baseline, and Month 6"
+     },
+     {
+      "measure": "Change in Central Blood Pressue",
+      "description": "Change in central blood pressure measured using an Arteriograph device will be measured in millimetres of mercury (mmHg)",
+      "timeFrame": "Baseline, and month 6"
+     },
+     {
+      "measure": "Change in Skin Elasticity",
+      "description": "Change in skin elasticity measured using a Cutometer, quantify in Arbitary unit",
+      "timeFrame": "Baseline and month 6"
+     },
+     {
+      "measure": "Change in Skin Hydration",
+      "description": "Change in skin hydration measured using a Corneometer, quantify in Arbitary unit",
+      "timeFrame": "Baseline and month 6"
+     },
+     {
+      "measure": "Change in Transepidermal Water Loss",
+      "description": "Change in skin barrier function measured as transepidermal water loss using a Tewameter quantify in Arbitary unit",
+      "timeFrame": "Baseline and Month 6"
+     },
+     {
+      "measure": "Change in Skin Pigmentation",
+      "description": "Change in skin pigmentation measured using a mexameter quantify in Arbitary unit",
+      "timeFrame": "Baseline and Month 6"
+     },
+     {
+      "measure": "Change in sebum secretion",
+      "description": "Change in skin sebum secretion measured using a Sebumeter quantify in Arbitary unit",
+      "timeFrame": "Baseline and Month 6"
+     },
+     {
+      "measure": "Change in Skin Wrinkle and Roughness",
+      "description": "Change in wrinkle and skin roughness parameters measured using a visiocan quantify in Arbitary unit",
+      "timeFrame": "Baseline and Month 6"
+     }
+    ]
+   }
+  },
+  "NCT07275359": {
+   "identificationModule": {
+    "nctId": "NCT07275359",
+    "orgStudyIdInfo": {
+     "id": "Pro00116416"
+    },
+    "secondaryIdInfos": [
+     {
+      "id": "1K76AG095138-01",
+      "type": "NIH",
+      "link": "https://reporter.nih.gov/quickSearch/1K76AG095138-01"
+     }
+    ],
+    "organization": {
+     "fullName": "Duke University",
+     "class": "OTHER"
+    },
+    "briefTitle": "Investigating Senolytic Properties in Pulmonary Rehabilitation and Metformin in COPD Exacerbations",
+    "officialTitle": "Investigating Senolytic Properties in Pulmonary Rehabilitation and Metformin in COPD Exacerbations",
+    "acronym": "INSPIRE-COPD-E"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-11",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2027-02-01",
+     "type": "ESTIMATED"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2029-02-01",
+     "type": "ESTIMATED"
+    },
+    "completionDateStruct": {
+     "date": "2030-10-01",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2025-11-28",
+    "studyFirstSubmitQcDate": "2025-11-28",
+    "studyFirstPostDateStruct": {
+     "date": "2025-12-10",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-11-02",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-11-03",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Determine feasibility of metformin administration in older persons with COPD without diabetes",
+      "description": "Enroll and retain ≥ 30 (66%) participants through 6 months study period",
+      "timeFrame": "6 months"
+     },
+     {
+      "measure": "Determine acceptability of metformin administration in older persons with COPD without diabetes",
+      "description": "≥70% completion of daily symptom diaries \\& weekly adherence logs",
+      "timeFrame": "6 months"
+     },
+     {
+      "measure": "Determine safety of metformin administration in older persons with COPD without diabetes",
+      "description": "≥90% of the blood glucose levels, renal and hepatic function will be within normal limits\\*; All lactate levels will be normal",
+      "timeFrame": "6 months"
+     },
+     {
+      "measure": "Determine tolerability of metformin administration in older persons with COPD without diabetes",
+      "description": "Adverse events and Serious adverse events",
+      "timeFrame": "6 months"
+     }
+    ]
+   }
+  },
+  "NCT04313634": {
+   "identificationModule": {
+    "nctId": "NCT04313634",
+    "orgStudyIdInfo": {
+     "id": "18-010546"
+    },
+    "organization": {
+     "fullName": "Mayo Clinic",
+     "class": "OTHER"
+    },
+    "briefTitle": "Targeting Cellular Senescence With Senolytics to Improve Skeletal Health in Older Humans",
+    "officialTitle": "Targeting Cellular Senescence With Senolytics to Improve Skeletal Health in Older Humans: A Phase 2, Single-Center, 20-week, Open-Label, Randomized Controlled Trial."
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2024-07",
+    "overallStatus": "COMPLETED",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2020-06-09",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2023-06-06",
+     "type": "ACTUAL"
+    },
+    "completionDateStruct": {
+     "date": "2023-06-06",
+     "type": "ACTUAL"
+    },
+    "studyFirstSubmitDate": "2020-03-17",
+    "studyFirstSubmitQcDate": "2020-03-17",
+    "studyFirstPostDateStruct": {
+     "date": "2020-03-18",
+     "type": "ACTUAL"
+    },
+    "resultsFirstSubmitDate": "2024-06-01",
+    "resultsFirstSubmitQcDate": "2024-07-19",
+    "resultsFirstPostDateStruct": {
+     "date": "2024-07-22",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2024-07-19",
+    "lastUpdatePostDateStruct": {
+     "date": "2024-07-22",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Change in C-terminal Telopeptide of Type I Collagen [CTX]",
+      "description": "Percent change in serum bone turnover markers C-terminal telopeptide of type I collagen \\[CTX\\]. The C-terminal telopeptide (CTX), also known as carboxy-terminal collagen crosslinks, is a biomarker used to measure the rate of bone turnover. It provides valuable information for assessing bone health and evaluating treatment responses.",
+      "timeFrame": "Baseline, 20 weeks"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Change in Bone Turnover Markers",
+      "description": "Percent change in amino-terminal propeptide of type I collagen (P1NP). The P1NP assay measures the serum concentration of the amino-terminal propeptide of type I procollagen (P1NP). As the concentration of this extension propeptide is directly proportional to the amount of new collagen laid down in bone, it can be used to assess bone formation.",
+      "timeFrame": "Baseline, 2 weeks"
+     },
+     {
+      "measure": "Change in Bone Turnover Markers",
+      "description": "Percent change in amino-terminal propeptide of type I collagen (P1NP). The P1NP assay measures the serum concentration of the amino-terminal propeptide of type I procollagen (P1NP). As the concentration of this extension propeptide is directly proportional to the amount of new collagen laid down in bone, it can be used to assess bone formation.",
+      "timeFrame": "Baseline, 4 weeks"
+     },
+     {
+      "measure": "Change in Bone Turnover Markers",
+      "description": "Percent change in amino-terminal propeptide of type I collagen (P1NP). The P1NP assay measures the serum concentration of the amino-terminal propeptide of type I procollagen (P1NP). As the concentration of this extension propeptide is directly proportional to the amount of new collagen laid down in bone, it can be used to assess bone formation.",
+      "timeFrame": "Baseline, 20 weeks"
+     },
+     {
+      "measure": "Change in Bone Mineral Density (BMD)",
+      "description": "Percent change in BMD by dual-energy X-ray absorptiometry (DXA) at the lumbar spine, hip ((total and femoral neck (FN), and radius (total and ultra-distal)).",
+      "timeFrame": "Baseline, 20 weeks"
+     },
+     {
+      "measure": "Change in Plasma Senescence-associated Secretory Phenotype (SASP)",
+      "description": "Percent change in SASP cells (representing the total senescence cell burden) present. Assessment of senescence markers in bone at baseline and 2 weeks.",
+      "timeFrame": "Baseline, 2 weeks"
+     }
+    ]
+   }
+  },
+  "NCT04733534": {
+   "identificationModule": {
+    "nctId": "NCT04733534",
+    "orgStudyIdInfo": {
+     "id": "SENSURV"
+    },
+    "secondaryIdInfos": [
+     {
+      "id": "U01CA246510",
+      "type": "NIH",
+      "link": "https://reporter.nih.gov/quickSearch/U01CA246510"
+     }
+    ],
+    "organization": {
+     "fullName": "St. Jude Children's Research Hospital",
+     "class": "OTHER"
+    },
+    "briefTitle": "An Open-Label Intervention Trial to Reduce Senescence and Improve Frailty in Adult Survivors of Childhood Cancer",
+    "officialTitle": "SEN-SURVIVORS: An Open-Label Intervention Trial to Reduce Senescence and Improve Frailty in Adult Survivors of Childhood Cancer"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-09",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "startDateStruct": {
+     "date": "2022-06-06",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2026-12",
+     "type": "ESTIMATED"
+    },
+    "completionDateStruct": {
+     "date": "2027-12",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2020-12-09",
+    "studyFirstSubmitQcDate": "2021-01-28",
+    "studyFirstPostDateStruct": {
+     "date": "2021-02-02",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-09-29",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-09-30",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Change in walking speed",
+      "description": "Walking speed will be measured by having the participant walk 4 meters as fast as he/she can walk. This test will be measured in meters per second.",
+      "timeFrame": "Baseline"
+     },
+     {
+      "measure": "Change in Walking Speed",
+      "description": "Walking speed will be measured by having the participant walk 4 meters as fast as he/she can walk. This test will be measured in meters per second.",
+      "timeFrame": "Day 30"
+     },
+     {
+      "measure": "Change in Walking Speed",
+      "description": "Walking speed will be measured by having the participant walk 4 meters as fast as he/she can walk. This test will be measured in meters per second.",
+      "timeFrame": "Day 60"
+     },
+     {
+      "measure": "Change in Walking Speed",
+      "description": "Walking speed will be measured by having the participant walk 4 meters as fast as he/she can walk. This test will be measured in meters per second.",
+      "timeFrame": "Day 150"
+     },
+     {
+      "measure": "Senescent cell abundance in blood (p16INK4A)",
+      "description": "Following a 12 hour overnight fast, 10 ml blood will be collected in EDTA tubes, processed at St. Jude and shipped to the Kirkland lab for evaluation of CD3+ peripheral blood T lymphocytes (PTBL) p16INK4A mRNA, a biomarker of senescence and chronological aging. CD3+ PTBL will be isolated from whole blood using Whole Blood CD3 Human Microbeads (Miltenyi Biotec, Cat# 130-090-874) by MACS sorting \\[79\\]. CD3+ cells will be lysed, mRNA isolated, and p16INK4A expression assayed by RT-PCR using a Taq-man primer-probe system.",
+      "timeFrame": "Baseline"
+     },
+     {
+      "measure": "Senescent cell abundance in blood (p16INK4A)",
+      "description": "Following a 12 hour overnight fast, 10 ml blood will be collected in EDTA tubes, processed at St. Jude and shipped to the Kirkland lab for evaluation of CD3+ peripheral blood T lymphocytes (PTBL) p16INK4A mRNA, a biomarker of senescence and chronological aging. CD3+ PTBL will be isolated from whole blood using Whole Blood CD3 Human Microbeads (Miltenyi Biotec, Cat# 130-090-874) by MACS sorting \\[79\\]. CD3+ cells will be lysed, mRNA isolated, and p16INK4A expression assayed by RT-PCR using a Taq-man primer-probe system.",
+      "timeFrame": "Day 7"
+     },
+     {
+      "measure": "Senescent cell abundance in blood (p16INK4A)",
+      "description": "Following a 12 hour overnight fast, 10 ml blood will be collected in EDTA tubes, processed at St. Jude and shipped to the Kirkland lab for evaluation of CD3+ peripheral blood T lymphocytes (PTBL) p16INK4A mRNA, a biomarker of senescence and chronological aging. CD3+ PTBL will be isolated from whole blood using Whole Blood CD3 Human Microbeads (Miltenyi Biotec, Cat# 130-090-874) by MACS sorting \\[79\\]. CD3+ cells will be lysed, mRNA isolated, and p16INK4A expression assayed by RT-PCR using a Taq-man primer-probe system",
+      "timeFrame": "Day 30"
+     },
+     {
+      "measure": "Senescent cell abundance in blood (p16INK4A)",
+      "description": "Following a 12 hour overnight fast, 10 ml blood will be collected in EDTA tubes, processed at St. Jude and shipped to the Kirkland lab for evaluation of CD3+ peripheral blood T lymphocytes (PTBL) p16INK4A mRNA, a biomarker of senescence and chronological aging. CD3+ PTBL will be isolated from whole blood using Whole Blood CD3 Human Microbeads (Miltenyi Biotec, Cat# 130-090-874) by MACS sorting \\[79\\]. CD3+ cells will be lysed, mRNA isolated, and p16INK4A expression assayed by RT-PCR using a Taq-man primer-probe system.",
+      "timeFrame": "Day 60"
+     },
+     {
+      "measure": "Senescent cell abundance in blood (p16INK4A)",
+      "description": "Following a 12 hour overnight fast, 10 ml blood will be collected in EDTA tubes, processed at St. Jude and shipped to the Kirkland lab for evaluation of CD3+ peripheral blood T lymphocytes (PTBL) p16INK4A mRNA, a biomarker of senescence and chronological aging. CD3+ PTBL will be isolated from whole blood using Whole Blood CD3 Human Microbeads (Miltenyi Biotec, Cat# 130-090-874) by MACS sorting \\[79\\]. CD3+ cells will be lysed, mRNA isolated, and p16INK4A expression assayed by RT-PCR using a Taq-man primer-probe system.",
+      "timeFrame": "Day 150"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Safety of two different senolytic therapies as assessed by treatment-related adverse events using CTCAE v5.0",
+      "description": "To test the safety of the combination of Dasatinib plus Quercetin or Fisetin alone",
+      "timeFrame": "150 days"
+     },
+     {
+      "measure": "Tolerability of two different senolytic therapies as assessed by treatment-related adverse events using CTCAE v5.0",
+      "description": "To test the tolerability of the combination of Dasatinib plus Quercetin or Fisetin alone",
+      "timeFrame": "150 days"
+     }
+    ]
+   }
+  },
+  "NCT07965230": {
+   "identificationModule": {
+    "nctId": "NCT07965230",
+    "orgStudyIdInfo": {
+     "id": "QUEST-CHF"
+    },
+    "organization": {
+     "fullName": "Lomonosov Moscow State University Medical Research and Educational Center",
+     "class": "OTHER"
+    },
+    "briefTitle": "Dihydroquercetin Therapy in Patients With Chronic Heart Failure (QUEST-CHF)",
+    "officialTitle": "Effects of Dihydroquercetin Therapy on Clinical Status and Senescent Cell Burden in Patients With Chronic Heart Failure: A Randomized Clinical Trial (QUEST-CHF)"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-11",
+    "overallStatus": "RECRUITING",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2026-11",
+     "type": "ESTIMATED"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2027-12",
+     "type": "ESTIMATED"
+    },
+    "completionDateStruct": {
+     "date": "2028-05",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2026-11-21",
+    "studyFirstSubmitQcDate": "2026-11-21",
+    "studyFirstPostDateStruct": {
+     "date": "2026-11-30",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-11-21",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-11-30",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Change in Calculated Tissue Expression Level of p16",
+      "description": "The estimated tissue expression level of p16 is calculated using an original formula based on the patient's age and the blood plasma levels of CD34+ and VCAM-1. A decrease in this value indicates a reduction in the senescent cell burden.",
+      "timeFrame": "Baseline and 16 weeks"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Change in Pulse Wave Velocity (PWV)",
+      "description": "Assessment of arterial stiffness. Pulse wave velocity is measured in meters per second (m/s) using a single-cuff BPLab Vasotens Office device.",
+      "timeFrame": "Baseline, 8 weeks, and 16 weeks"
+     },
+     {
+      "measure": "Change in 6-Minute Walk Test (6MWT) Distance",
+      "description": "Assessment of the patient's functional capacity and exercise tolerance. Distance is measured in meters.",
+      "timeFrame": "Baseline, 8 weeks, and 16 weeks"
+     },
+     {
+      "measure": "Change in Quality of Life Score Evaluated by EQ-5D Questionnaire",
+      "description": "Patient-reported quality of life is assessed using the EQ-5D questionnaire.",
+      "timeFrame": "Baseline and 16 weeks"
+     }
+    ]
+   }
+  },
+  "NCT04063124": {
+   "identificationModule": {
+    "nctId": "NCT04063124",
+    "orgStudyIdInfo": {
+     "id": "HSC20190222H"
+    },
+    "organization": {
+     "fullName": "The University of Texas Health Science Center at San Antonio",
+     "class": "OTHER"
+    },
+    "briefTitle": "Senolytic Therapy to Modulate Progression of Alzheimer's Disease",
+    "officialTitle": "Pilot Study to Investigate the Safety and Feasibility of Senolytic Therapy to Modulate Progression of Alzheimer's Disease (SToMP-AD)",
+    "acronym": "SToMP-AD"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2023-02",
+    "overallStatus": "COMPLETED",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2020-02-14",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2021-12-10",
+     "type": "ACTUAL"
+    },
+    "completionDateStruct": {
+     "date": "2023-01-30",
+     "type": "ACTUAL"
+    },
+    "studyFirstSubmitDate": "2019-08-01",
+    "studyFirstSubmitQcDate": "2019-08-16",
+    "studyFirstPostDateStruct": {
+     "date": "2019-08-21",
+     "type": "ACTUAL"
+    },
+    "resultsFirstSubmitDate": "2023-02-03",
+    "resultsFirstSubmitQcDate": "2023-02-03",
+    "resultsFirstPostDateStruct": {
+     "date": "2023-03-06",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2023-02-03",
+    "lastUpdatePostDateStruct": {
+     "date": "2023-03-06",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Brain Penetrance of Dasatinib (D)",
+      "description": "Cerebrospinal Fluid (CSF) collected by lumbar puncture before and after 12 weeks of treatment to determine levels of drug that reach the central nervous system will be measured by high performance liquid chromatography/mass spectrometry (HPLC/MS)",
+      "timeFrame": "Change from 0 to 12 weeks"
+     },
+     {
+      "measure": "Brain Penetrance of Quercetin (Q)",
+      "description": "CSF collected by lumbar puncture before and after 12 weeks of treatment to determine levels of drug that reach the central nervous system using HPLC/MS",
+      "timeFrame": "Change from 0 to 12 weeks"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Alzheimer's Disease Marker - CSF Tau",
+      "description": "Cerebrospinal Fluid collected by lumbar puncture analyzed for level of tau proteins present in CSF",
+      "timeFrame": "Change from 0 to 12 weeks"
+     },
+     {
+      "measure": "Alzheimer's Disease Marker - CSF Amyloid Beta",
+      "description": "Cerebrospinal Fluid collected by lumbar puncture analyzed for level of amyloid beta proteins present in CSF",
+      "timeFrame": "Change from 0 to 12 weeks"
+     },
+     {
+      "measure": "Senescence Marker IL-6 in CSF",
+      "description": "Laboratory measure of level of IL-6 found in CSF collected pre and post treatment",
+      "timeFrame": "Change from 0 to 12 weeks"
+     },
+     {
+      "measure": "Senescence Marker P16 in CSF",
+      "description": "Laboratory measure of level of P16 found in CSF collected pre and post treatment",
+      "timeFrame": "Change from 0 to 12 weeks"
+     },
+     {
+      "measure": "Electronic Gait Mapping Under Single and Dual-task Conditions",
+      "description": "Participants walk on a pressure-sensitive walkway to capture data on gait speed",
+      "timeFrame": "Change from 0 to 12 weeks"
+     },
+     {
+      "measure": "Montreal Cognitive Assessment (MoCA)",
+      "description": "A test which scores the participant with score ranges between 0 and 30. A score of 26 or over is considered normal. Individuals with mild cognitive impairment score lower and individuals with Alzheimer's disease score even lower.",
+      "timeFrame": "Change from 0 to 12 weeks"
+     }
+    ]
+   }
+  },
+  "NCT07144293": {
+   "identificationModule": {
+    "nctId": "NCT07144293",
+    "orgStudyIdInfo": {
+     "id": "A5426"
+    },
+    "secondaryIdInfos": [
+     {
+      "id": "39074",
+      "type": "OTHER",
+      "domain": "DAIDS Document ID"
+     }
+    ],
+    "organization": {
+     "fullName": "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "class": "NIH"
+    },
+    "briefTitle": "Improving Physical Ability and Cellular Senescence Elimination in HIV",
+    "officialTitle": "Improving Physical Ability and Cellular Senescence Elimination in HIV",
+    "acronym": "IPACE-HIV"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-11",
+    "overallStatus": "COMPLETED",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2025-12-04",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2026-08-26",
+     "type": "ACTUAL"
+    },
+    "completionDateStruct": {
+     "date": "2026-08-26",
+     "type": "ACTUAL"
+    },
+    "studyFirstSubmitDate": "2025-08-20",
+    "studyFirstSubmitQcDate": "2025-08-20",
+    "studyFirstPostDateStruct": {
+     "date": "2025-08-27",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-11-13",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-11-18",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Occurrence of Grade 2 or higher adverse events (AEs) after initiation of study treatment.",
+      "timeFrame": "24 weeks"
+     },
+     {
+      "measure": "Occurrence of premature treatment discontinuations.",
+      "timeFrame": "24 weeks"
+     },
+     {
+      "measure": "Absolute change in gait speed on 4-meter walk.",
+      "timeFrame": "From Week 0 to Week 12"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Absolute change in time to complete 5 chair stands.",
+      "timeFrame": "From Week 0 to Week 12"
+     },
+     {
+      "measure": "Absolute change in Short Performance Physical Battery (SPPB) Total Balance Test score.",
+      "description": "The Short Performance Physical Battery (SPPB) Total Balance Test scores range from a minimum of 0 to a maximum of 4. Higher scores indicate better balance performance.",
+      "timeFrame": "From Week 0 to Week 12"
+     },
+     {
+      "measure": "Absolute change in the SPPB score.",
+      "description": "The SPPB scores range from a minimum of 0 to a maximum of 12. Higher scores indicate better physical performance.",
+      "timeFrame": "From Week 0 to Week 12"
+     },
+     {
+      "measure": "Absolute change in 4-meter gait speed.",
+      "timeFrame": "From Week 0 to Week 24"
+     },
+     {
+      "measure": "Absolute change in SPPB total balance test score.",
+      "description": "The SPPB Total Balance Test scores range from a minimum of 0 to a maximum of 4. Higher scores indicate better balance performance.",
+      "timeFrame": "From Week 0 to Week 24"
+     },
+     {
+      "measure": "Absolute change in SPPB score.",
+      "description": "The SPPB scores range from a minimum of 0 to a maximum of 12. Higher scores indicate better physical performance.",
+      "timeFrame": "From Week 0 to Week 24"
+     },
+     {
+      "measure": "Absolute change in timed chair stands.",
+      "timeFrame": "From Week 0 to Week 24"
+     },
+     {
+      "measure": "Absolute change in plasma senescence-associated secretory phenotype (SASP) biomarkers.",
+      "timeFrame": "From Week 0 to Weeks 12 and 24"
+     },
+     {
+      "measure": "Absolute change in serum SASP biomarkers.",
+      "timeFrame": "From Week 0 to Weeks 12 and 24"
+     },
+     {
+      "measure": "Absolute change in cognitive function on the AIDS Clinical Trials Group (ACTG) Neuropsychology Battery \"Neuropsychological Battery\" section",
+      "description": "Higher scores indicate better cognitive performance.",
+      "timeFrame": "From Week 0 to Weeks 12 and 24"
+     },
+     {
+      "measure": "Absolute change in symptoms of anxiety and depression using the Patient Health Questionnaire-9 (PHQ-9) assessments",
+      "description": "The PHQ-9 scores range from a minimum of 0 to a maximum of 27. Lower scores indicate better mental health, while higher scores indicate more severe depression.",
+      "timeFrame": "From Week 0 to Weeks 12 and 24"
+     },
+     {
+      "measure": "Absolute change in Veterans Aging Cohort Study (VACS) Index 2.0.",
+      "description": "The VACS Index 2.0 scores range from a minimum of 0 to a maximum of 164. Higher scores indicate a higher risk of mortality and worse health outcomes.",
+      "timeFrame": "From Week 0 to Weeks 12 and 24"
+     },
+     {
+      "measure": "Absolute change in participant-reported Quality of Life (QoL) on the Patient-Reported Outcomes Measurement Information System (PROMIS) QoL measure",
+      "description": "The PROMIS QoL measure have no fixed minimum score, but scores can theoretically go as low as 0 and no fixed maximum score, but scores can theoretically go as high as 100. Higher scores indicate better quality of life.",
+      "timeFrame": "From Week 0 to Weeks 12 and 24"
+     }
+    ]
+   }
+  },
+  "NCT05653258": {
+   "identificationModule": {
+    "nctId": "NCT05653258",
+    "orgStudyIdInfo": {
+     "id": "STUDY00002506"
+    },
+    "secondaryIdInfos": [
+     {
+      "id": "R01AG075684",
+      "type": "NIH",
+      "link": "https://reporter.nih.gov/quickSearch/R01AG075684"
+     }
+    ],
+    "organization": {
+     "fullName": "Cedars-Sinai Medical Center",
+     "class": "OTHER"
+    },
+    "briefTitle": "Single Nuclei RNA-seq to Map Adipose Cellular Populations and Senescent Cells in Older Subjects",
+    "officialTitle": "Single Nuclei RNA-sequencing to Map Adipose Cellular Populations and Senescent Cells in Older Subjects"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-03",
+    "overallStatus": "RECRUITING",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2023-10-17",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2027-02-01",
+     "type": "ESTIMATED"
+    },
+    "completionDateStruct": {
+     "date": "2028-02-01",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2022-12-07",
+    "studyFirstSubmitQcDate": "2022-12-07",
+    "studyFirstPostDateStruct": {
+     "date": "2022-12-16",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-03-16",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-03-18",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Insulin sensitivity",
+      "description": "Change in skeletal muscle insulin sensitivity",
+      "timeFrame": "Week 4 and Week 15"
+     },
+     {
+      "measure": "Glucose tolerance",
+      "description": "Measurement of change in glucose tolerance using a glucose tolerance test",
+      "timeFrame": "Baseline to Week 14"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Senescence-associated secretory phenotype (SASP)",
+      "description": "Measurement of change of SASP in adipose tissue",
+      "timeFrame": "Baseline to Week 16"
+     }
+    ]
+   }
+  },
+  "NCT04685590": {
+   "identificationModule": {
+    "nctId": "NCT04685590",
+    "orgStudyIdInfo": {
+     "id": "IRB00067429"
+    },
+    "organization": {
+     "fullName": "Washington University School of Medicine",
+     "class": "OTHER"
+    },
+    "briefTitle": "Senolytic Therapy to Modulate the Progression of Alzheimer's Disease (SToMP-AD) Study",
+    "officialTitle": "Phase II Clinical Trial to Evaluate the Safety and Feasibility of Senolytic Therapy in Alzheimer's Disease",
+    "acronym": "SToMP-AD"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-03",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2021-12-22",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2028-01",
+     "type": "ESTIMATED"
+    },
+    "completionDateStruct": {
+     "date": "2029-01",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2020-12-22",
+    "studyFirstSubmitQcDate": "2020-12-22",
+    "studyFirstPostDateStruct": {
+     "date": "2020-12-28",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-03-31",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-04-01",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Serious Adverse Events (SAEs) and Adverse Events (AEs) in treatment group as compared to placebo group",
+      "description": "Adverse Events (AEs) and SAEs will be collected at each in-person visit and at scheduled telephone visits from baseline to week 48. Incidence of SAEs between groups (treatment vs. placebo) will be reviewed by the Data Safety Monitoring Board (DSMB) for clinical significance.",
+      "timeFrame": "Baseline to Week 48"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Change in cellular senescence blood marker Senescence-Associated Secretory Phenotype (SASP) composite score",
+      "description": "Composite score (average z-score of log-transformed values) of ten primary SASP factors measured in blood.",
+      "timeFrame": "Baseline to Week 12"
+     },
+     {
+      "measure": "Change in cellular senescence blood marker Cluster of Differentiation 3 (CD3) in blood",
+      "description": "Primary markers of cellular senescence CD3 measured in blood.",
+      "timeFrame": "Baseline to Week 12"
+     },
+     {
+      "measure": "Change in cellular senescence blood marker cyclin-dependent kinase inhibitor 2A (p16INK4A+) in blood",
+      "description": "Primary markers of cellular senescence p16INK4A+ measured in blood.",
+      "timeFrame": "Baseline to Week 12"
+     },
+     {
+      "measure": "Change in cellular senescence blood marker T cells in blood",
+      "description": "Primary markers of cellular senescence T cells measured in blood.",
+      "timeFrame": "Baseline to Week 12"
+     },
+     {
+      "measure": "Change in Clinical Dementia Rating Scale Sum of Boxes (CDR-SB) slope",
+      "description": "CDR is calculated on the basis of testing six different cognitive and behavioral domains such as memory, orientation, judgment and problem solving, community affairs, home and hobbies performance, and personal care. The CDR is based on a scale of 0-3: no dementia (CDR = 0), questionable dementia (CDR = 0.5), MCI (CDR = 1), moderate cognitive impairment (CDR = 2), and severe cognitive impairment (CDR = 3). The six domains are often summed to create a 0 - 18 \"sum of the boxes\" score. CDR-SB has been shown to demonstrate sensitivity to cognitive changes associated with progression of amnestic mild cognitive impairment (aMCI) and early Alzheimer's Disease (AD).",
+      "timeFrame": "Baseline to Week 48"
+     },
+     {
+      "measure": "Change in the 14 - item Alzheimer's Disease Assessment Scale - Cognitive subscale (ADAS-Cog 14) slope",
+      "description": "A psychometric instrument that evaluates memory, attention, reasoning, language, orientation, and praxis. A higher score indicates more impairment. Scores from the original portion of the test range from 0 (best) to 65 (worse), and are added to the mean of the words not immediately recalled (max of 10) and the number of items not recalled after a delay (ranging from 0-10) all total the maximum score of 85. A positive change indicates cognitive worsening.",
+      "timeFrame": "Baseline to Week 48"
+     },
+     {
+      "measure": "Change in Positron Emission Tomography (PET) - Computed Tomography (CT) - brain tau pathology",
+      "description": "Tau levels in the brain will measured by 18F AV1451 PET imaging to assess target engagement of dasatinib and quercetin (D+Q) and impact on brain tau as a relevant Alzheimer's Disease (AD) biomarker.",
+      "timeFrame": "Baseline to Week 48"
+     }
+    ]
+   }
+  },
+  "NCT06018467": {
+   "identificationModule": {
+    "nctId": "NCT06018467",
+    "orgStudyIdInfo": {
+     "id": "EU CT: 2022-502076-23-00"
+    },
+    "secondaryIdInfos": [
+     {
+      "id": "2022-502076-23-00",
+      "type": "OTHER",
+      "domain": "CTIS"
+     },
+     {
+      "id": "NNF21OC0067839",
+      "type": "OTHER_GRANT",
+      "domain": "Novo Nordisk Foundation"
+     }
+    ],
+    "organization": {
+     "fullName": "Odense University Hospital",
+     "class": "OTHER"
+    },
+    "briefTitle": "Senolytics to Improve Osteoporosis Therapy",
+    "officialTitle": "SENolytics to Improve Osteoporosis Therapy: a Randomised Controlled Clinical Trial The SENIOR Trial",
+    "acronym": "SENIOR"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-10",
+    "overallStatus": "COMPLETED",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2023-09-06",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2026-04-24",
+     "type": "ACTUAL"
+    },
+    "completionDateStruct": {
+     "date": "2026-04-24",
+     "type": "ACTUAL"
+    },
+    "studyFirstSubmitDate": "2023-08-23",
+    "studyFirstSubmitQcDate": "2023-08-29",
+    "studyFirstPostDateStruct": {
+     "date": "2023-08-30",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-10-20",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-10-23",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Bone resorption marker CTX",
+      "description": "Change in circulating marker of bone resorption C-terminal telopeptide of type I collagen (CTX) at 21 weeks.",
+      "timeFrame": "Baseline, week 5, week 13, week 21"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Bone resorption marker TRAcP",
+      "description": "Change in circulating marker of bone resorption Tartrate Resistant Acid Phosphatase (TRAcP) at 21 weeks.",
+      "timeFrame": "Baseline, week 5, week 13, week 21"
+     },
+     {
+      "measure": "Bone formation markers (PINP, osteocalcin, and bone alkaline phosphatase)",
+      "description": "Change in circulating markers of bone formation (PINP, osteocalcin, and bone alkaline phosphatase) at 21 weeks.",
+      "timeFrame": "Baseline, week 5, week 13, week 21"
+     }
+    ]
+   }
+  },
+  "NCT02848131": {
+   "identificationModule": {
+    "nctId": "NCT02848131",
+    "orgStudyIdInfo": {
+     "id": "15-005843"
+    },
+    "organization": {
+     "fullName": "Mayo Clinic",
+     "class": "OTHER"
+    },
+    "briefTitle": "Senescence in Chronic Kidney Disease",
+    "officialTitle": "Senescence, Frailty, and Mesenchymal Stem Cell Functionality in Chronic Kidney Disease: Effect of Senolytic Agents"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-05",
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2016-07",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2027-04",
+     "type": "ESTIMATED"
+    },
+    "completionDateStruct": {
+     "date": "2027-04",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2016-03-22",
+    "studyFirstSubmitQcDate": "2016-07-27",
+    "studyFirstPostDateStruct": {
+     "date": "2016-07-28",
+     "type": "ESTIMATED"
+    },
+    "lastUpdateSubmitDate": "2026-05-15",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-05-19",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Change in proportion of senescent cells (representing the total senescent cell burden) present",
+      "description": "Assessment of senescence markers in skin, fat, and/or blood at baseline and day 14.",
+      "timeFrame": "Baseline, Day 14"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Change in proportion of senescent mesenchymal stem cells present",
+      "description": "Assessment of senescence markers in mesenchymal stem cells at baseline and day 14.",
+      "timeFrame": "Baseline, Day 14"
+     },
+     {
+      "measure": "Change in mesenchymal stem cell function",
+      "description": "Assessment of functional studies in mesenchymal stem cells at baseline and day 14. Number of subjects with change in stem cell function related to treatment.",
+      "timeFrame": "Baseline, Day 14"
+     },
+     {
+      "measure": "Change in Frailty index score",
+      "description": "Assessment by Fried and other frailty criteria at baseline and day 14.",
+      "timeFrame": "Baseline, Day 14"
+     },
+     {
+      "measure": "Change in kidney function",
+      "description": "Assessment by estimated and measured glomerular filtration rate at baseline, day 14, month 4, and month 12.",
+      "timeFrame": "Baseline, Day 14, Month 4, Month 12"
+     }
+    ]
+   }
+  },
+  "NCT07270120": {
+   "identificationModule": {
+    "nctId": "NCT07270120",
+    "orgStudyIdInfo": {
+     "id": "STUDY20251750"
+    },
+    "organization": {
+     "fullName": "Ohio State University",
+     "class": "OTHER"
+    },
+    "briefTitle": "Senolytics for Secondary Progressive MS",
+    "officialTitle": "Senolytics to Improve Physical and Cognitive Function in Older Adults With Multiple Sclerosis"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2025-12",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2026-01-15",
+     "type": "ESTIMATED"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2027-01-15",
+     "type": "ESTIMATED"
+    },
+    "completionDateStruct": {
+     "date": "2028-01-15",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2025-11-19",
+    "studyFirstSubmitQcDate": "2025-12-04",
+    "studyFirstPostDateStruct": {
+     "date": "2025-12-08",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2025-12-04",
+    "lastUpdatePostDateStruct": {
+     "date": "2025-12-08",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Participant retention rate",
+      "description": "Participant retention rate with D+Q therapy with no more than one missed study visit",
+      "timeFrame": "Baseline until 3 months"
+     },
+     {
+      "measure": "Recruitment feasibility",
+      "description": "The number of subjects screened to identify eligible participants",
+      "timeFrame": "Baseline"
+     },
+     {
+      "measure": "Frequency of adverse drug effects of dasatinib and quercetin",
+      "description": "Frequency of adverse drug effects of dasatinib and quercetin",
+      "timeFrame": "From baseline through study completion at 1 year"
+     }
+    ]
+   }
+  },
+  "NCT05838560": {
+   "identificationModule": {
+    "nctId": "NCT05838560",
+    "orgStudyIdInfo": {
+     "id": "202302203"
+    },
+    "organization": {
+     "fullName": "Washington University School of Medicine",
+     "class": "OTHER"
+    },
+    "briefTitle": "Dasatinib Plus Quercetin for Accelerated Aging in Mental Disorders",
+    "officialTitle": "Dasatinib Plus Quercetin for Accelerated Aging in Mental Disorders"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-04",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2023-07-01",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2027-10-01",
+     "type": "ESTIMATED"
+    },
+    "completionDateStruct": {
+     "date": "2027-10-01",
+     "type": "ESTIMATED"
+    },
+    "studyFirstSubmitDate": "2023-04-17",
+    "studyFirstSubmitQcDate": "2023-04-28",
+    "studyFirstPostDateStruct": {
+     "date": "2023-05-01",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-04-15",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-04-21",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Number of participants who successfully completed and safely tolerated the intervention",
+      "description": "Test the safety and feasibility of dasatinib plus quercetin",
+      "timeFrame": "10 weeks"
+     }
+    ]
+   }
+  },
+  "NCT05422885": {
+   "identificationModule": {
+    "nctId": "NCT05422885",
+    "orgStudyIdInfo": {
+     "id": "Pro00053594"
+    },
+    "organization": {
+     "fullName": "Hebrew SeniorLife",
+     "class": "OTHER"
+    },
+    "briefTitle": "Safety and Feasibility of Dasatinib and Quercetin in Adults at Risk for Alzheimer's Disease",
+    "officialTitle": "Senolytics To Alleviate Mobility Issues and Neurological Impairment in Aging",
+    "acronym": "STAMINA"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2025-02",
+    "overallStatus": "COMPLETED",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2022-05-20",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2024-01-24",
+     "type": "ACTUAL"
+    },
+    "completionDateStruct": {
+     "date": "2024-01-24",
+     "type": "ACTUAL"
+    },
+    "studyFirstSubmitDate": "2022-03-14",
+    "studyFirstSubmitQcDate": "2022-06-13",
+    "studyFirstPostDateStruct": {
+     "date": "2022-06-21",
+     "type": "ACTUAL"
+    },
+    "resultsFirstSubmitDate": "2025-01-23",
+    "resultsFirstSubmitQcDate": "2025-02-21",
+    "resultsFirstPostDateStruct": {
+     "date": "2025-03-17",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2025-02-21",
+    "lastUpdatePostDateStruct": {
+     "date": "2025-03-17",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Neurovascular Coupling",
+      "description": "Change in cerebral blood flow during an N-back cognitive task using transcranial doppler ultrasound.",
+      "timeFrame": "Screening, 8, and 14 weeks"
+     },
+     {
+      "measure": "Executive Function",
+      "description": "Assess change in executive cognitive function using TRAILS test, corrected for response time. Higher scores indicate worse executive functioning.",
+      "timeFrame": "Baseline, 8, and 14 weeks"
+     },
+     {
+      "measure": "Gait Speed",
+      "description": "Assess change in gait speed. Performed without a distracting cognitive task.",
+      "timeFrame": "Baseline, 8, and 14 weeks"
+     },
+     {
+      "measure": "Montreal Cognitive Assessment (MoCA) Score",
+      "description": "The Montreal Cognitive Assessment evaluates global cognition. Scores range from 0-30 points, with higher scores indicating better cognition",
+      "timeFrame": "Baseline, 8, and 14 weeks"
+     }
+    ],
+    "secondaryOutcomes": [
+     {
+      "measure": "Physical Performance",
+      "description": "Assessment of overall physical function using the short physical performance battery (SPPB) scored from 0-12, based on a composite of balance, strength, and walking speed. Higher scores indicate better mobility.",
+      "timeFrame": "Baseline, 8, and 14 weeks"
+     },
+     {
+      "measure": "Mobility",
+      "description": "Test of mobility using timed up and go test, including standing from a chair, walking, and turning.",
+      "timeFrame": "Baseline, 8, and 14 weeks"
+     },
+     {
+      "measure": "Grip Strength",
+      "description": "Measure of grip strength using a hand dynamometer.",
+      "timeFrame": "Baseline, 8, and 14 weeks"
+     },
+     {
+      "measure": "Gait Speed During Cognitive Task",
+      "description": "Measure of gait speed during a cognitive task.",
+      "timeFrame": "Baseline, 8, and 14 weeks"
+     },
+     {
+      "measure": "P16 ink4a Expression in CD3 Positive Cells",
+      "description": "Measure of P16 ink4a expression in senescent CD3 lymphocytes in the blood.",
+      "timeFrame": "Screening and 14 weeks"
+     },
+     {
+      "measure": "SASP Factors in Blood and Urine",
+      "description": "Measure of the senescence-associated biomarkers IL-1alpha picogram/mL and IL-6 picogram/mL.",
+      "timeFrame": "Screening and 14 weeks"
+     },
+     {
+      "measure": "SASP Factors in Blood and Urine",
+      "description": "Measure of the senescence-associated biomarkers MMP-9 nanograms/mL and MMP-12 nanograms/mL.",
+      "timeFrame": "Screening and 14 weeks"
+     }
+    ]
+   }
+  },
+  "NCT02652052": {
+   "identificationModule": {
+    "nctId": "NCT02652052",
+    "orgStudyIdInfo": {
+     "id": "15-004683"
+    },
+    "secondaryIdInfos": [
+     {
+      "id": "NCI-2021-14235",
+      "type": "REGISTRY",
+      "domain": "CTRP (Clinical Trial Reporting Program)"
+     }
+    ],
+    "organization": {
+     "fullName": "Mayo Clinic",
+     "class": "OTHER"
+    },
+    "briefTitle": "Hematopoietic Stem Cell Transplant Survivors Study",
+    "officialTitle": "Hematopoietic Stem Cell Transplant Survivors Study (HTSS Study)"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2025-01",
+    "overallStatus": "COMPLETED",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2016-03-01",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2023-05-23",
+     "type": "ACTUAL"
+    },
+    "completionDateStruct": {
+     "date": "2023-05-23",
+     "type": "ACTUAL"
+    },
+    "studyFirstSubmitDate": "2015-11-19",
+    "studyFirstSubmitQcDate": "2016-01-07",
+    "studyFirstPostDateStruct": {
+     "date": "2016-01-11",
+     "type": "ESTIMATED"
+    },
+    "lastUpdateSubmitDate": "2025-01-13",
+    "lastUpdatePostDateStruct": {
+     "date": "2025-01-15",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Frailty",
+      "description": "Evaluate the association of frailty with measures of senescence in HSCT survivors - level of frailty as assessed by FRIED",
+      "timeFrame": "Up to 180 days"
+     }
+    ]
+   }
+  },
+  "NCT07000734": {
+   "identificationModule": {
+    "nctId": "NCT07000734",
+    "orgStudyIdInfo": {
+     "id": "202503023"
+    },
+    "organization": {
+     "fullName": "Washington University School of Medicine",
+     "class": "OTHER"
+    },
+    "briefTitle": "Fortifying Healthy Behaviors, Optimizing Medical Therapies and Enhancing Cognitive Function in Older Adults-pilot Study",
+    "officialTitle": "Fortifying Healthy Behaviors, Optimizing Medical Therapies and Enhancing Cognitive Function in Older Adults-pilot Study",
+    "acronym": "FOES"
+   },
+   "statusModule": {
+    "statusVerifiedDate": "2026-08",
+    "overallStatus": "COMPLETED",
+    "expandedAccessInfo": {
+     "hasExpandedAccess": false
+    },
+    "startDateStruct": {
+     "date": "2025-07-28",
+     "type": "ACTUAL"
+    },
+    "primaryCompletionDateStruct": {
+     "date": "2026-04-30",
+     "type": "ACTUAL"
+    },
+    "completionDateStruct": {
+     "date": "2026-04-30",
+     "type": "ACTUAL"
+    },
+    "studyFirstSubmitDate": "2025-05-19",
+    "studyFirstSubmitQcDate": "2025-05-29",
+    "studyFirstPostDateStruct": {
+     "date": "2025-06-03",
+     "type": "ACTUAL"
+    },
+    "lastUpdateSubmitDate": "2026-08-17",
+    "lastUpdatePostDateStruct": {
+     "date": "2026-08-19",
+     "type": "ACTUAL"
+    }
+   },
+   "outcomesModule": {
+    "primaryOutcomes": [
+     {
+      "measure": "Number of participants who completed the outcome measure assessments and intervention",
+      "description": "Reviewing feasibility outcomes including recruitment, retention, participant adherence, interventionist fidelity to behavioral treament protocols and collection of outcome measures.",
+      "timeFrame": "5 months"
+     }
+    ],
+    "otherOutcomes": [
+     {
+      "measure": "Motor function",
+      "description": "Endurance capacity; 6 Minute Walking Test Lower body power: Leg dynamometer Skeletal muscle: D3 creatine dilution",
+      "timeFrame": "5 months"
+     },
+     {
+      "measure": "Cognitive Function",
+      "description": "NIH Toolbox Cognitive Battery, Fluid Cognition Composite. Each of the 5 subscales have a mean of 100 with a standard deviation of 15.",
+      "timeFrame": "5 months"
+     },
+     {
+      "measure": "Immune Function",
+      "description": "Blood draws to look at biomarkers related to immune function",
+      "timeFrame": "5 months"
+     }
+    ]
+   }
+  }
+ }
+}

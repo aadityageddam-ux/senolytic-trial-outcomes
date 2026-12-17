@@ -1,0 +1,11 @@
+"outcome_type","category_code","trials","category","total","percent","trials_any_level"
+"Primary","biological_markers",13,"Biological markers",23,56.5,18
+"Secondary","biological_markers",15,"Biological markers",23,65.2,18
+"Primary","physical_function",7,"Physical function",23,30.4,12
+"Secondary","physical_function",10,"Physical function",23,43.5,12
+"Primary","cognition_or_condition_specific_health",1,"Cognition or condition-specific health",23,4.3,8
+"Secondary","cognition_or_condition_specific_health",7,"Cognition or condition-specific health",23,30.4,8
+"Primary","patient_reported_outcomes",0,"Patient-reported outcomes",23,0,5
+"Secondary","patient_reported_outcomes",5,"Patient-reported outcomes",23,21.7,5
+"Primary","safety_or_feasibility",7,"Safety or feasibility",23,30.4,10
+"Secondary","safety_or_feasibility",4,"Safety or feasibility",23,17.4,10
