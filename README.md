@@ -1,14 +1,16 @@
-# Beyond Biomarkers
+# Senolytic Clinical Trial Landscape
 
-**What do human senolytic trials plan to measure?**
+I used ClinicalTrials.gov to ask what human senolytic trials planned to measure. I screened 65 unique records, classified 183 registered outcomes, and wrote R scripts to reproduce the tables and figures.
 
-Of 23 human senolytic trials registered on ClinicalTrials.gov, 13 list a biological marker as a primary outcome. Only 7 list any patient-relevant primary outcome (physical function, cognition or condition-specific health, or a patient-reported measure), and none list a patient-reported primary outcome.
+Of the 23 included trials, **13 listed a biological marker as a primary outcome** and **7 listed a patient-relevant primary outcome**. That second category includes physical function, cognition, condition-specific health, and patient-reported measures. None of the trials listed a patient-reported measure as a primary outcome.
+
+[Methods](docs/METHODS.md) · [Results table](output/key_numbers.csv) · [R analysis workflow](PUBH3242-00-run-all.R)
 
 ![Trials listing each outcome category by outcome level](output/Figure2_q1_categories.png)
 
 ## Why it matters
 
-Senolytics are drugs meant to clear senescent cells, one of the most studied ideas in aging biology. Whether they ever earn approval for an aging-related use depends on whether trials show benefits people can feel, not just changes in blood or tissue markers. This project audits what the current trials have committed to measuring before any results come in.
+The choice of primary outcomes shapes what a trial is designed to tell us about changes in biology and changes in how people feel or function. This project describes registered outcome plans in a November 2026 snapshot.
 
 ## Findings
 
@@ -16,7 +18,7 @@ Senolytics are drugs meant to clear senescent cells, one of the most studied ide
 | --- | --- |
 | Q1. Which outcome categories do trials list as primary? | Biomarkers lead (13 of 23). Patient-relevant outcomes trail (7 of 23). Patient-reported outcomes appear only as secondary (5 of 23). |
 | Q2. How many trials list both a biomarker and a patient-relevant outcome? | 12 of 23. In 10 of those 12, at least one of the pair is primary. |
-| Q3. Does this differ by treatment? | Fisetin 4 of 7 list both kinds, dasatinib + quercetin 5 of 11, other agents 3 of 5. Three dasatinib + quercetin trials list only safety outcomes. |
+| Q3. Does this differ by treatment? | Fisetin 4 of 7 list both kinds, dasatinib + quercetin 5 of 11, other agents 3 of 5. Three dasatinib + quercetin trials list only safety or feasibility outcomes. |
 
 Every number above is recomputed by the code and written to [`output/key_numbers.csv`](output/key_numbers.csv).
 
